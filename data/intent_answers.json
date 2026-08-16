@@ -1,0 +1,20 @@
+{
+  "internship_duration": "The Zynxis AI/ML internship runs for 8 weeks, covering weekly tasks from EDA through NLP and a final capstone project in Week 8.",
+  "task_submission": "Weekly tasks should be submitted through the designated submission portal or shared drive by the deadline mentioned in that week's task sheet, usually as a notebook or report file.",
+  "submission_deadline": "Each week's task deadline is specified in that week's task sheet; typically tasks are due by the end of the assigned week (Sunday night) unless stated otherwise.",
+  "certificate": "Interns who complete all 8 weeks of tasks and the final capstone project will receive a certificate of completion from Zynxis.",
+  "stipend": "This is an unpaid learning-focused internship; no monetary stipend is provided, but interns gain hands-on ML project experience and a certificate.",
+  "tools_required": "You'll need Python 3, Jupyter/Colab or an IDE, and libraries like pandas, scikit-learn, NLTK, and Streamlit; specific tools are listed in each week's task sheet.",
+  "eligibility": "The internship is open to students and recent graduates with basic Python and machine learning fundamentals; no prior professional ML experience is required.",
+  "mentor_contact": "You can reach your assigned mentor via the official Zynxis communication channel (email or Slack/WhatsApp group) shared during onboarding for questions or feedback.",
+  "remote_or_onsite": "This is a fully remote internship; all tasks, communication, and submissions are handled online.",
+  "weekly_task_structure": "Each week focuses on a specific ML topic \u2014 starting from EDA and preprocessing, moving through classification, regression, clustering, and NLP, culminating in a Week 8 capstone project.",
+  "capstone_project": "The Week 8 capstone requires building a complete end-to-end AI/ML project for Zynxis, including data preparation, model training, evaluation, a deployed interface, a full report, and a 5-minute presentation.",
+  "extension_or_late_policy": "Extensions are granted only in genuine circumstances and must be requested in advance from your mentor; late submissions without prior approval may affect your certificate eligibility.",
+  "team_or_individual": "The internship tasks and the capstone project are completed individually, though you're welcome to discuss concepts with peers.",
+  "grading_evaluation": "Tasks are evaluated based on correctness, code quality, and clarity of analysis; the capstone is additionally graded on deployment, documentation, and presentation.",
+  "recommendation_letter": "Interns who perform exceptionally well and complete the program successfully may request a letter of recommendation from Zynxis.",
+  "prerequisite_courses": "Basic knowledge of Python programming and introductory statistics/machine learning concepts is recommended before starting; no advanced coursework is mandatory.",
+  "technical_support": "For technical issues (environment setup, library errors, etc.), reach out to your mentor or the internship support channel with details of the error and your setup.",
+  "greeting": "Hello! I'm the Zynxis Internship FAQ Assistant. Ask me about deadlines, submissions, the capstone project, certificates, or anything else about the program."
+}

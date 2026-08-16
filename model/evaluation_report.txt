@@ -1,0 +1,30 @@
+Zynxis FAQ Intent Classifier - Evaluation Report
+==================================================
+Test Accuracy: 0.8169
+Macro F1 Score: 0.8065
+
+Classification Report:
+                          precision    recall  f1-score   support
+
+        capstone_project       1.00      0.33      0.50         3
+             certificate       0.60      1.00      0.75         3
+             eligibility       0.50      0.75      0.60         4
+extension_or_late_policy       1.00      0.50      0.67         4
+      grading_evaluation       1.00      0.75      0.86         4
+                greeting       0.50      1.00      0.67         3
+     internship_duration       1.00      1.00      1.00         6
+          mentor_contact       1.00      1.00      1.00         4
+    prerequisite_courses       1.00      0.75      0.86         4
+   recommendation_letter       1.00      0.75      0.86         4
+        remote_or_onsite       1.00      0.50      0.67         4
+                 stipend       1.00      1.00      1.00         4
+     submission_deadline       0.50      1.00      0.67         4
+         task_submission       1.00      1.00      1.00         4
+      team_or_individual       1.00      0.75      0.86         4
+       technical_support       1.00      1.00      1.00         4
+          tools_required       1.00      1.00      1.00         4
+   weekly_task_structure       0.67      0.50      0.57         4
+
+                accuracy                           0.82        71
+               macro avg       0.88      0.81      0.81        71
+            weighted avg       0.89      0.82      0.82        71

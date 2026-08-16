@@ -1,0 +1,353 @@
+text,intent
+How long is the Zynxis internship?,internship_duration
+What is the duration of this internship program?,internship_duration
+How many weeks does the internship last?,internship_duration
+When does the internship end?,internship_duration
+Is this an 8 week program?,internship_duration
+How long do I need to commit to this internship?,internship_duration
+What's the total length of the program?,internship_duration
+Does the internship run for two months?,internship_duration
+How many weeks total do we have?,internship_duration
+Can you tell me the internship timeline length?,internship_duration
+What's the start to finish timeframe here?,internship_duration
+Is 8 weeks the fixed length or can it vary?,internship_duration
+How many weeks are covered start to end?,internship_duration
+When did the program start and when will it finish?,internship_duration
+Roughly how long will this whole thing take?,internship_duration
+Quick question - how long is the Zynxis internship?,internship_duration
+"Hey, what is the duration of this internship program?",internship_duration
+"I was wondering, how many weeks does the internship last?",internship_duration
+"Just curious, when does the internship end?",internship_duration
+"Could you tell me, is this an 8 week program?",internship_duration
+"I want to know, how long do I need to commit to this internship?",internship_duration
+"Can you explain, what's the total length of the program?",internship_duration
+"So, does the internship run for two months?",internship_duration
+Quick question - can you tell me the internship timeline length?,internship_duration
+"Hey, what's the start to finish timeframe here?",internship_duration
+"I was wondering, is 8 weeks the fixed length or can it vary?",internship_duration
+"Just curious, how many weeks are covered start to end?",internship_duration
+"Could you tell me, when did the program start and when will it finish?",internship_duration
+"I want to know, roughly how long will this whole thing take?",internship_duration
+How do I submit my weekly task?,task_submission
+Where should I upload my assignment?,task_submission
+What is the process for submitting internship work?,task_submission
+How do I turn in this week's project?,task_submission
+Where do I send my completed notebook?,task_submission
+Is there a portal to submit tasks?,task_submission
+How should I share my code for review?,task_submission
+What format should I submit my task in?,task_submission
+Do I email my assignment or upload it somewhere?,task_submission
+How do I hand in my weekly deliverable?,task_submission
+Quick question - how do I submit my weekly task?,task_submission
+"Hey, where should I upload my assignment?",task_submission
+"I was wondering, what is the process for submitting internship work?",task_submission
+"Just curious, how do I turn in this week's project?",task_submission
+"Could you tell me, where do I send my completed notebook?",task_submission
+"I want to know, is there a portal to submit tasks?",task_submission
+"Can you explain, how should I share my code for review?",task_submission
+"So, what format should I submit my task in?",task_submission
+Quick question - how do I hand in my weekly deliverable?,task_submission
+When is the deadline for this week's task?,submission_deadline
+What time is the submission due?,submission_deadline
+Is there a strict deadline for tasks?,submission_deadline
+Can I submit my task a day late?,submission_deadline
+What happens if I miss the deadline?,submission_deadline
+How much time do I get per weekly task?,submission_deadline
+When exactly does each week's task close?,submission_deadline
+Are weekend submissions allowed?,submission_deadline
+Do deadlines fall on Sundays?,submission_deadline
+What's the cutoff time for submissions?,submission_deadline
+Quick question - when is the deadline for this week's task?,submission_deadline
+"Hey, what time is the submission due?",submission_deadline
+"I was wondering, is there a strict deadline for tasks?",submission_deadline
+"Just curious, can I submit my task a day late?",submission_deadline
+"Could you tell me, what happens if I miss the deadline?",submission_deadline
+"I want to know, how much time do I get per weekly task?",submission_deadline
+"Can you explain, when exactly does each week's task close?",submission_deadline
+"So, are weekend submissions allowed?",submission_deadline
+Quick question - what's the cutoff time for submissions?,submission_deadline
+Will I get a certificate after this internship?,certificate
+Do you provide a completion certificate?,certificate
+How do I earn my internship certificate?,certificate
+Is a certificate guaranteed at the end?,certificate
+What are the requirements for getting certified?,certificate
+Do I need to finish all weeks to get a certificate?,certificate
+Will Zynxis issue an official certificate?,certificate
+Is the certificate digital or printed?,certificate
+When will I receive my certificate?,certificate
+Does missing a task affect my certificate eligibility?,certificate
+Quick question - will I get a certificate after this internship?,certificate
+"Hey, do you provide a completion certificate?",certificate
+"I was wondering, how do I earn my internship certificate?",certificate
+"Just curious, is a certificate guaranteed at the end?",certificate
+"Could you tell me, what are the requirements for getting certified?",certificate
+"I want to know, do I need to finish all weeks to get a certificate?",certificate
+"Can you explain, will Zynxis issue an official certificate?",certificate
+"So, is the certificate digital or printed?",certificate
+Quick question - does missing a task affect my certificate eligibility?,certificate
+Is this internship paid?,stipend
+Do interns receive a stipend?,stipend
+Will I get paid for this internship?,stipend
+Is there any compensation involved?,stipend
+How much is the internship stipend?,stipend
+Does Zynxis pay interns monthly?,stipend
+Is this a paid or unpaid position?,stipend
+Am I eligible for a salary during this program?,stipend
+What is the pay structure for interns?,stipend
+Do I get financial compensation for completing tasks?,stipend
+Quick question - is this internship paid?,stipend
+"Hey, do interns receive a stipend?",stipend
+"I was wondering, will I get paid for this internship?",stipend
+"Just curious, is there any compensation involved?",stipend
+"Could you tell me, how much is the internship stipend?",stipend
+"I want to know, does Zynxis pay interns monthly?",stipend
+"Can you explain, is this a paid or unpaid position?",stipend
+"So, am I eligible for a salary during this program?",stipend
+Quick question - do I get financial compensation for completing tasks?,stipend
+What tools do I need for this internship?,tools_required
+Which software should I install?,tools_required
+What programming language is used?,tools_required
+Do I need Jupyter Notebook or Colab?,tools_required
+What Python libraries are required?,tools_required
+Is prior knowledge of Streamlit needed?,tools_required
+What IDE do you recommend for the tasks?,tools_required
+Do I need a GPU for these tasks?,tools_required
+What packages should I have installed?,tools_required
+Which ML libraries are used throughout the program?,tools_required
+Quick question - what tools do I need for this internship?,tools_required
+"Hey, which software should I install?",tools_required
+"I was wondering, what programming language is used?",tools_required
+"Just curious, do I need Jupyter Notebook or Colab?",tools_required
+"Could you tell me, what Python libraries are required?",tools_required
+"I want to know, is prior knowledge of Streamlit needed?",tools_required
+"Can you explain, what IDE do you recommend for the tasks?",tools_required
+"So, do I need a GPU for these tasks?",tools_required
+Quick question - which ML libraries are used throughout the program?,tools_required
+Who is eligible to apply for this internship?,eligibility
+Can final year students apply?,eligibility
+Do I need prior ML experience to join?,eligibility
+What are the eligibility criteria?,eligibility
+Is this internship open to beginners?,eligibility
+Do I need a CS degree to qualify?,eligibility
+Can second year students apply for this?,eligibility
+What background is required to join?,eligibility
+Is coding experience mandatory before applying?,eligibility
+Are non-CS students allowed to apply?,eligibility
+Quick question - who is eligible to apply for this internship?,eligibility
+"Hey, can final year students apply?",eligibility
+"I was wondering, do I need prior ML experience to join?",eligibility
+"Just curious, what are the eligibility criteria?",eligibility
+"Could you tell me, is this internship open to beginners?",eligibility
+"I want to know, do I need a CS degree to qualify?",eligibility
+"Can you explain, can second year students apply for this?",eligibility
+"So, what background is required to join?",eligibility
+Quick question - are non-CS students allowed to apply?,eligibility
+How do I contact my mentor?,mentor_contact
+Who do I ask if I have questions about a task?,mentor_contact
+Is there a mentor assigned to interns?,mentor_contact
+How can I reach out for help with my project?,mentor_contact
+Where can I ask technical questions?,mentor_contact
+Is there a support channel for interns?,mentor_contact
+How do I get feedback on my submitted work?,mentor_contact
+Can I message my mentor directly?,mentor_contact
+What's the best way to escalate an issue?,mentor_contact
+Who reviews our weekly submissions?,mentor_contact
+Quick question - how do I contact my mentor?,mentor_contact
+"Hey, who do I ask if I have questions about a task?",mentor_contact
+"I was wondering, is there a mentor assigned to interns?",mentor_contact
+"Just curious, how can I reach out for help with my project?",mentor_contact
+"Could you tell me, where can I ask technical questions?",mentor_contact
+"I want to know, is there a support channel for interns?",mentor_contact
+"Can you explain, how do I get feedback on my submitted work?",mentor_contact
+"So, can I message my mentor directly?",mentor_contact
+Quick question - who reviews our weekly submissions?,mentor_contact
+Is this internship remote or onsite?,remote_or_onsite
+Do I need to visit the office?,remote_or_onsite
+Can I complete this internship from home?,remote_or_onsite
+Is physical attendance required?,remote_or_onsite
+Where is the internship located?,remote_or_onsite
+Do interns work virtually?,remote_or_onsite
+Is there an in-person component to this program?,remote_or_onsite
+Can international students do this remotely?,remote_or_onsite
+Is relocation required for this internship?,remote_or_onsite
+Are all tasks done online?,remote_or_onsite
+Quick question - is this internship remote or onsite?,remote_or_onsite
+"Hey, do I need to visit the office?",remote_or_onsite
+"I was wondering, can I complete this internship from home?",remote_or_onsite
+"Just curious, is physical attendance required?",remote_or_onsite
+"Could you tell me, where is the internship located?",remote_or_onsite
+"I want to know, do interns work virtually?",remote_or_onsite
+"Can you explain, is there an in-person component to this program?",remote_or_onsite
+"So, can international students do this remotely?",remote_or_onsite
+Quick question - are all tasks done online?,remote_or_onsite
+What topics are covered each week?,weekly_task_structure
+What does the weekly task structure look like?,weekly_task_structure
+Can you outline the internship curriculum?,weekly_task_structure
+What ML concepts will I learn week by week?,weekly_task_structure
+Is there a fixed syllabus for each week?,weekly_task_structure
+What is covered in the early weeks?,weekly_task_structure
+Does the program cover NLP and deep learning?,weekly_task_structure
+What's the general flow of tasks in this internship?,weekly_task_structure
+Which topics come before the capstone?,weekly_task_structure
+Is clustering part of the curriculum?,weekly_task_structure
+Quick question - what topics are covered each week?,weekly_task_structure
+"Hey, what does the weekly task structure look like?",weekly_task_structure
+"I was wondering, can you outline the internship curriculum?",weekly_task_structure
+"Just curious, what ML concepts will I learn week by week?",weekly_task_structure
+"Could you tell me, is there a fixed syllabus for each week?",weekly_task_structure
+"I want to know, what is covered in the early weeks?",weekly_task_structure
+"Can you explain, does the program cover NLP and deep learning?",weekly_task_structure
+"So, what's the general flow of tasks in this internship?",weekly_task_structure
+Quick question - is clustering part of the curriculum?,weekly_task_structure
+What is the final capstone project about?,capstone_project
+What are the requirements for the Week 8 project?,capstone_project
+What should the capstone deliverables include?,capstone_project
+Do I need to deploy my final project?,capstone_project
+How long should the final presentation be?,capstone_project
+Is a project report required for the capstone?,capstone_project
+What kind of project can I build for the capstone?,capstone_project
+Does the capstone need a deployed app?,capstone_project
+What's expected in the final week's submission?,capstone_project
+Can I choose my own capstone project idea?,capstone_project
+Quick question - what is the final capstone project about?,capstone_project
+"Hey, what are the requirements for the Week 8 project?",capstone_project
+"I was wondering, what should the capstone deliverables include?",capstone_project
+"Just curious, do I need to deploy my final project?",capstone_project
+"Could you tell me, how long should the final presentation be?",capstone_project
+"I want to know, is a project report required for the capstone?",capstone_project
+"Can you explain, what kind of project can I build for the capstone?",capstone_project
+"So, does the capstone need a deployed app?",capstone_project
+Quick question - can I choose my own capstone project idea?,capstone_project
+Can I get an extension on a task?,extension_or_late_policy
+What if I need more time to finish a task?,extension_or_late_policy
+Is there a late submission policy?,extension_or_late_policy
+How do I request a deadline extension?,extension_or_late_policy
+Will I be penalized for late submission?,extension_or_late_policy
+Can deadlines be pushed for valid reasons?,extension_or_late_policy
+What happens if I submit after the deadline?,extension_or_late_policy
+Is there any grace period for submissions?,extension_or_late_policy
+Who do I ask for a task extension?,extension_or_late_policy
+Are late tasks still accepted?,extension_or_late_policy
+Quick question - can I get an extension on a task?,extension_or_late_policy
+"Hey, what if I need more time to finish a task?",extension_or_late_policy
+"I was wondering, is there a late submission policy?",extension_or_late_policy
+"Just curious, how do I request a deadline extension?",extension_or_late_policy
+"Could you tell me, will I be penalized for late submission?",extension_or_late_policy
+"I want to know, can deadlines be pushed for valid reasons?",extension_or_late_policy
+"Can you explain, what happens if I submit after the deadline?",extension_or_late_policy
+"So, is there any grace period for submissions?",extension_or_late_policy
+Quick question - are late tasks still accepted?,extension_or_late_policy
+Do I work in a team or individually?,team_or_individual
+Is this internship a group project?,team_or_individual
+Can I collaborate with other interns on tasks?,team_or_individual
+Are we assigned into teams?,team_or_individual
+Is the capstone a solo project?,team_or_individual
+Can I pair up with a friend for the tasks?,team_or_individual
+Do we work independently throughout?,team_or_individual
+Is teamwork required for this program?,team_or_individual
+Are group submissions allowed?,team_or_individual
+Do interns get grouped for the final project?,team_or_individual
+Quick question - do I work in a team or individually?,team_or_individual
+"Hey, is this internship a group project?",team_or_individual
+"I was wondering, can I collaborate with other interns on tasks?",team_or_individual
+"Just curious, are we assigned into teams?",team_or_individual
+"Could you tell me, is the capstone a solo project?",team_or_individual
+"I want to know, can I pair up with a friend for the tasks?",team_or_individual
+"Can you explain, do we work independently throughout?",team_or_individual
+"So, is teamwork required for this program?",team_or_individual
+Quick question - do interns get grouped for the final project?,team_or_individual
+How are our tasks graded?,grading_evaluation
+What criteria is used to evaluate submissions?,grading_evaluation
+Is there a grading rubric for tasks?,grading_evaluation
+How is the capstone project evaluated?,grading_evaluation
+"What matters most in evaluation, code or results?",grading_evaluation
+Do presentation skills affect my grade?,grading_evaluation
+Is documentation considered during evaluation?,grading_evaluation
+How strict is the grading for weekly tasks?,grading_evaluation
+What are mentors looking for in submissions?,grading_evaluation
+Does code quality affect my final evaluation?,grading_evaluation
+Quick question - how are our tasks graded?,grading_evaluation
+"Hey, what criteria is used to evaluate submissions?",grading_evaluation
+"I was wondering, is there a grading rubric for tasks?",grading_evaluation
+"Just curious, how is the capstone project evaluated?",grading_evaluation
+"Could you tell me, what matters most in evaluation, code or results?",grading_evaluation
+"I want to know, do presentation skills affect my grade?",grading_evaluation
+"Can you explain, is documentation considered during evaluation?",grading_evaluation
+"So, how strict is the grading for weekly tasks?",grading_evaluation
+Quick question - does code quality affect my final evaluation?,grading_evaluation
+Can I get a recommendation letter?,recommendation_letter
+Does Zynxis provide LORs after the internship?,recommendation_letter
+How do I request a reference letter?,recommendation_letter
+Is a recommendation letter guaranteed?,recommendation_letter
+Who do I ask for a LOR?,recommendation_letter
+Can top performing interns get a reference?,recommendation_letter
+Will my mentor write me a recommendation?,recommendation_letter
+Is a letter of recommendation part of the program?,recommendation_letter
+Do I need to request the LOR separately?,recommendation_letter
+Can I use Zynxis as a reference later?,recommendation_letter
+Quick question - can I get a recommendation letter?,recommendation_letter
+"Hey, does Zynxis provide LORs after the internship?",recommendation_letter
+"I was wondering, how do I request a reference letter?",recommendation_letter
+"Just curious, is a recommendation letter guaranteed?",recommendation_letter
+"Could you tell me, who do I ask for a LOR?",recommendation_letter
+"I want to know, can top performing interns get a reference?",recommendation_letter
+"Can you explain, will my mentor write me a recommendation?",recommendation_letter
+"So, is a letter of recommendation part of the program?",recommendation_letter
+Quick question - can I use Zynxis as a reference later?,recommendation_letter
+Do I need to complete any courses before starting?,prerequisite_courses
+What prerequisites are recommended for this internship?,prerequisite_courses
+Should I know machine learning basics beforehand?,prerequisite_courses
+Is Python knowledge mandatory before joining?,prerequisite_courses
+Do I need statistics background for this program?,prerequisite_courses
+What should I study before the internship starts?,prerequisite_courses
+Is deep learning knowledge required beforehand?,prerequisite_courses
+Can complete beginners handle this internship?,prerequisite_courses
+What foundational skills are expected?,prerequisite_courses
+Is any certification required before applying?,prerequisite_courses
+Quick question - do I need to complete any courses before starting?,prerequisite_courses
+"Hey, what prerequisites are recommended for this internship?",prerequisite_courses
+"I was wondering, should I know machine learning basics beforehand?",prerequisite_courses
+"Just curious, is Python knowledge mandatory before joining?",prerequisite_courses
+"Could you tell me, do I need statistics background for this program?",prerequisite_courses
+"I want to know, what should I study before the internship starts?",prerequisite_courses
+"Can you explain, is deep learning knowledge required beforehand?",prerequisite_courses
+"So, can complete beginners handle this internship?",prerequisite_courses
+Quick question - is any certification required before applying?,prerequisite_courses
+"I'm facing an error, who can help me?",technical_support
+What do I do if my code isn't working?,technical_support
+Is there technical support for interns?,technical_support
+Who fixes environment setup issues?,technical_support
+"My library installation failed, what should I do?",technical_support
+How do I report a bug in the task instructions?,technical_support
+Where can I get help debugging my code?,technical_support
+Is there troubleshooting support available?,technical_support
+Who do I contact for setup problems?,technical_support
+Can mentors help with technical errors?,technical_support
+"Quick question - i'm facing an error, who can help me?",technical_support
+"Hey, what do I do if my code isn't working?",technical_support
+"I was wondering, is there technical support for interns?",technical_support
+"Just curious, who fixes environment setup issues?",technical_support
+"Could you tell me, my library installation failed, what should I do?",technical_support
+"I want to know, how do I report a bug in the task instructions?",technical_support
+"Can you explain, where can I get help debugging my code?",technical_support
+"So, is there troubleshooting support available?",technical_support
+Quick question - can mentors help with technical errors?,technical_support
+Hi,greeting
+Hello,greeting
+Hey there,greeting
+Good morning,greeting
+Is anyone there?,greeting
+"Hey, can you help me?",greeting
+"Hello, I have a question",greeting
+Hi there,greeting
+Hey,greeting
+Good evening,greeting
+Quick question - hi,greeting
+"Hey, hello",greeting
+"I was wondering, hey there",greeting
+"Just curious, good morning",greeting
+"Could you tell me, is anyone there?",greeting
+"I want to know, hey, can you help me?",greeting
+"Can you explain, hello, I have a question",greeting
+"So, hi there",greeting
+Quick question - good evening,greeting
